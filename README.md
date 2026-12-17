@@ -1,2 +1,2 @@
 # Afro Chops Two
-A simple multipage website
+The second coming of food to your taste buds
