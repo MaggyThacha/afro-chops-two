@@ -1,0 +1,64 @@
+*{box-sizing:border-box;margin:0}
+body{font-family:Inter,system-ui,sans-serif;line-height:1.55;color:#000;background:#fff}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%;border-radius:6px}
+h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;margin-bottom:16px}
+h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:24px}
+h3{font-size:1rem;font-weight:500;margin-top:14px}
+p{margin-bottom:12px}
+.card p,.split p,.grid p,small{color:#6b6b6b}
+.wrap{max-width:1140px;margin:0 auto;padding:40px 24px}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:24px}
+nav{display:flex;gap:28px;align-items:center}
+nav [aria-current]{text-decoration:underline;text-underline-offset:6px}
+.menu{display:none}
+.btn{display:inline-block;background:#000;color:#fff;border:1px solid #000;border-radius:6px;padding:11px 22px;font:500 1rem Inter,system-ui,sans-serif;cursor:pointer}
+.btn:hover{opacity:.8}
+.alt{background:#e6e6e6;border-color:#e6e6e6;color:#000}
+.small{padding:6px 14px;font-size:.85rem}
+.full{width:100%}
+:focus-visible{outline:3px solid #d9480f;outline-offset:2px}
+.lead{max-width:540px;font-size:1.1rem}
+.narrow{max-width:460px}
+.wide{width:100%;max-height:520px;object-fit:cover;margin-top:28px}
+.grid{display:grid;gap:24px}
+.c2{grid-template-columns:repeat(2,1fr)}
+.c3{grid-template-columns:repeat(3,1fr)}
+.card img{width:100%;aspect-ratio:1;object-fit:cover}
+.c2 .card img,.c2>img{aspect-ratio:3/2;width:100%;object-fit:cover}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.split>img{width:100%;max-height:600px;object-fit:cover}
+.flip>img{order:-1}
+.top{align-items:start}
+.product{align-items:start}
+.price{font-size:1.3rem;font-weight:500}
+.prose{max-width:680px;margin:40px auto}
+.featured{display:grid;grid-template-columns:3fr 2fr;gap:24px}
+.featured>:first-child{grid-row:span 2}
+.featured img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.featured>:first-child img{aspect-ratio:1}
+.quote{border:1px solid #e6e6e6;border-radius:8px;padding:20px}
+figcaption{display:flex;gap:12px;align-items:center;margin-top:20px;font-size:.85rem}
+figcaption img{width:40px;height:40px;border-radius:50%;object-fit:cover}
+.band{background:#f7f7f7}
+.band .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.band h2{margin:0}
+.banner{min-height:520px;display:grid;place-content:center;justify-items:center;text-align:center;color:#fff;padding:24px;background:linear-gradient(#0007,#0007),url(images/pear-stack.jpg) center/cover}
+.over header{position:absolute;left:0;right:0;color:#fff}
+label{display:block;font-size:.85rem;margin-bottom:16px;width:100%}
+input,textarea{display:block;width:100%;margin-top:6px;padding:11px;border:1px solid #ddd;border-radius:6px;font:inherit}
+.row{display:flex;gap:20px}
+footer{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:24px;border-top:1px solid #e6e6e6;font-size:.9rem}
+footer a{display:block;margin-top:10px}
+#toast{position:fixed;bottom:24px;left:50%;translate:-50%;background:#000;color:#fff;padding:12px 20px;border-radius:6px;margin:0;width:max-content;max-width:90%}
+#toast:empty{display:none}
+@media(max-width:760px){
+ header{flex-wrap:wrap}
+ .menu{display:block;background:none;border:1px solid currentColor;color:inherit;border-radius:6px;padding:6px 12px}
+ nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:14px;padding-top:16px}
+ nav.open{display:flex}
+ .over header{background:#000c}
+ .split,.c2,.c3,.featured{grid-template-columns:1fr}
+ .featured>:first-child{grid-row:auto}
+ footer{grid-template-columns:1fr 1fr}
+}
