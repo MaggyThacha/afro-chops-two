@@ -1,2 +1,2 @@
-# afro-chops-two
+# Afro Chops Two
 A simple multipage website
